@@ -9,11 +9,11 @@ public class LaStudentsMgmtAppliApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(LaStudentsMgmtAppliApplication.class, args);
                 int i=10;
-<<<<<<< HEAD
+                String name="Pandurang";
 		int i=20; 
-=======
-				String name="Pandurang";
->>>>>>> 526d9e083f778694b1e9ec0849a51427e00fd592
+
+				
+
 	}
 
 }
