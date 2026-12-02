@@ -8,6 +8,7 @@ public class LaStudentsMgmtAppliApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(LaStudentsMgmtAppliApplication.class, args);
+                int i=10;
 	}
 
 }
