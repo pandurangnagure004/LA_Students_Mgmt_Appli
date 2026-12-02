@@ -10,7 +10,7 @@ public class LaStudentsMgmtAppliApplication {
 		SpringApplication.run(LaStudentsMgmtAppliApplication.class, args);
                 int i=10;
                 String name="Pandurang";
-		int i=20; 
+		        int i=20; 
 
 				
 
