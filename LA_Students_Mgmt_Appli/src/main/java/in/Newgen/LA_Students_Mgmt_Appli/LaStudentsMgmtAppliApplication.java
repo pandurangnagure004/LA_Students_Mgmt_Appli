@@ -10,11 +10,18 @@ public class LaStudentsMgmtAppliApplication {
 		SpringApplication.run(LaStudentsMgmtAppliApplication.class, args);
                 int i=10;
                 String name="Pandurang";
+
 		        int i=20; 
 	}
 		
 	public void stashCheck02(){
 		String name ="Pandurang";
 		String degree="BSC computer Science";	
-		}
+		}			 
+	}
+
+	public void m1(){
+	int i=100;
+	int j=200;
+		   
 }
