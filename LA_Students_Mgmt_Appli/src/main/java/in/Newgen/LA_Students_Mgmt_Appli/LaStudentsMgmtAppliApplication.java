@@ -27,4 +27,8 @@ public class LaStudentsMgmtAppliApplication {
 	int j=200;
 		        }
 
+	public void stachCheck04(){
+	int i=100;
+	int j=200;
+
 }
