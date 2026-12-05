@@ -17,11 +17,14 @@ public class LaStudentsMgmtAppliApplication {
 	public void stashCheck02(){
 		String name ="Pandurang";
 		String degree="BSC computer Science";	
-		}			 
+		}
+		        
+			 
 	}
 
-	public void m1(){
+	public void stachCheck021(){
 	int i=100;
 	int j=200;
-		   
+		        }
+
 }
