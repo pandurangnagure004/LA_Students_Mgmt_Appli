@@ -10,7 +10,6 @@ public class LaStudentsMgmtAppliApplication {
 		SpringApplication.run(LaStudentsMgmtAppliApplication.class, args);
                 int i=10;
                 String name="Pandurang";
-		String Fullname="Pandurang Maruti Ngaure";
 
 		        int i=20; 
 	}
@@ -18,7 +17,6 @@ public class LaStudentsMgmtAppliApplication {
 	public void stashCheck02(){
 		String name ="Pandurang";
 		String degree="BSC computer Science";	
-Sting
 		}
 		        
 			 
